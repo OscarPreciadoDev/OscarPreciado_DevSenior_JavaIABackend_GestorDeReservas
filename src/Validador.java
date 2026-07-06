@@ -27,7 +27,7 @@ public class Validador {
 
     public static boolean horaValida(int hora) {
 
-        if(hora > 8 && hora < 19 ) {
+        if(hora > 7 && hora < 19 ) {
             System.out.println("La hora ingresada es valida.");
             return true;
         }
@@ -38,6 +38,30 @@ public class Validador {
     }
 
     // Metodo para verificar validez de un nombre de cliente. Que no sea nulo ni quede vacio al quitar los espacios
+
+    public static int leerHora(Scanner sc, int[] listaHoras, int total) {
+        while (true) {
+            int hora = leerEntero(sc, "Ingrese la hora de la reserva: ");
+            if (horaValida(hora)) {
+                boolean horaRepetida = false;
+
+                for (int i = 0; i < total; i++) {
+                    if (listaHoras[i] == hora) {
+                        horaRepetida = true;
+                        break;
+                    }
+                }
+                if (horaRepetida) {
+                    System.out.println("La hora ingresada no esta disponible.");
+                } else {
+                    System.out.println("La hora ingresada esta disponible.");
+                    return  hora;
+                }
+            }
+
+        }
+    }
+
 
     public static boolean nombreValido(String nombre){
 
@@ -66,11 +90,31 @@ public class Validador {
 
     }
 
+    // Metodo vare ingresar un servicio. Utizando el validador de servicio.
+
+    public static int leerServicio(Scanner sc){
+
+        while (true) {
+            int servicio = leerEntero(sc, "Ingrese el codigo del servicio: ");
+            if (servicioValido(servicio)){
+                return servicio;
+            }
+            else {
+                System.out.println("El servicio ingresado no es valido.");
+            }
+
+        }
+    }
+
+    // Metodo para ingresar un nombre de Usuario, Utilizando el validador de Nombre.
+
     public static String leerNombre(Scanner sc, String texto) {
         while (true) {
             System.out.print(texto);
             String nombre = sc.nextLine();
-            if ()
+            if (nombreValido(nombre)){
+                return nombre;
+            }
         }
     }
 

@@ -16,10 +16,10 @@ public class App {
 
             switch (opcion) {
                 case 1:
-                    //Operaciones.agendar;
+                    Operaciones.agendar(sc);
                     break;
                 case 2:
-                    //Operaciones.listarReservas;
+                    Operaciones.listarReservas();
                     break;
                 case 3:
                     //Operaciones.cancelarReserva;
