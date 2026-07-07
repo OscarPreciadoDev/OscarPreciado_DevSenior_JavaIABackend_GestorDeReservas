@@ -22,10 +22,10 @@ public class App {
                     Operaciones.listarReservas();
                     break;
                 case 3:
-                    //Operaciones.cancelarReserva;
+                    Operaciones.cancelarReservas(sc);
                     break;
                 case 4:
-                    //Operaciones.Reportefinanciero;
+                    Operaciones.reporteFinanciero();
                     break;
                 case 5:
                     System.out.println("Saliendo del sistema... ");

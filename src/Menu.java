@@ -1,9 +1,10 @@
 // Todo lo que el usuario ve y escribe, imprime las opciones y lee la eleccion
 // Contiene un metodo que dibuja el menu y un metodo que lee la opcion del usuario
 
-import java.util.Scanner;
-public class Menu {
+import java.util.Scanner;           // Importacion de libreria de Scanner
+public class Menu {                 // Declaracion de la clase menu, publica para usarse libremente en el taller
 
+    // Metodo que despliega un menu de opciones
     public static void desplegarMenu(){
         System.out.println();
         System.out.println("***      GESTOR DE RESERVAS      ***");
@@ -16,6 +17,7 @@ public class Menu {
         System.out.println();
     }
 
+    // Metodo que toma al scanner como parametro, y devuelve un entero usando el validador de entero
     public static int leerOpcion(Scanner sc){
         return Validador.leerEntero(sc, "Elige una opcion: ");
     }
