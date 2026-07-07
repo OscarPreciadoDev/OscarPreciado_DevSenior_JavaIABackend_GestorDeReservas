@@ -1,11 +1,11 @@
-// Arranque con el main. Muestra un meno en un ciclo y llama a las demas clases
+// Arranque con el main. Muestra un meno en un ciclo y llama a las demás clases
 // Debe coontener el ciclo principal del programa y el scanner compartido
 
 
 import java.util.Scanner;
 
 public class App {
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);
         int opcion = 0;

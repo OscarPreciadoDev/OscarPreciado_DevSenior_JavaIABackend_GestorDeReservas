@@ -10,22 +10,22 @@ public class Validador {
 
         while (true) {
             System.out.print(texto);
-            // Verificar si la entrada contiene un numero entero
+            // Verificar si la entrada contiene un número entero
             if (sc.hasNextInt()){
                 int valor = sc.nextInt();
-                // Consumo de salto de linea pendiente
+                // Consumo de salto de línea pendiente
                 sc.nextLine();
                 return valor;
             }
             else {
                 System.out.println("Eso no es un numero entero. Intenta de nuevo.");
-                // Consumo de salto de linea pendiente
+                // Consumo de salto de línea pendiente
                 sc.nextLine();
             }
         }
     }
 
-    // Metodo para verificar validez de hora de una reserva. El rango de valores valido de entrada de hora comprende de [8 - 18]
+    // Metodo para verificar validez de hora de una reserva. El rango de valores válido de entrada de hora comprende de [8 - 18]
     public static boolean horaValida(int hora) {
 
         if(hora > 7 && hora < 19 ) {
@@ -65,7 +65,7 @@ public class Validador {
                     }
                 }
 
-                // Si la hora esta repetida, imprime mensaje pero no retorna, repite el ciclo
+                // Si la hora está repetida, imprime mensaje, pero no retorna, repite el ciclo
                 if (horaRepetida) {
                     System.out.println("La hora ingresada no esta disponible.");
                 } else {
@@ -79,26 +79,26 @@ public class Validador {
         }
     }
 
-    // Metodo para verificar si un nombre ingresado es valido, recibe unicamente el nombre a validar
+    // Metodo para verificar si un nombre ingresado es válido, recibe unicamente el nombre a validar
     public static boolean nombreValido(String nombre){
 
         // Se utiliza el metodo .trim() para quitar los espacios al nombre y se almacena en una variable local
         String nombreSinEspacios = nombre.trim();
 
-        // Verifica si el nombre esta vacio, de ser asi devuelve false, el nombre no es valido
+        // Verifica si el nombre esta vacio, de ser asi devuelve false, el nombre no es válido
         if (nombreSinEspacios.isEmpty()){
             System.out.println("El nombre es obligatorio.");
             return false;
         }
 
-        // De no estar vacio el nombre, se pasara como valido. Se retorna verdadero
+        // De no estar vacio el nombre, se pasará como válido. Se retorna verdadero
         else {
             System.out.println("El nombre es valido.");
             return true;
         }
     }
 
-    // Metodo para verificar validez de codigo de Servicio, recibe un numero entero. debe estar en un rango de [1 - 3]
+    // Metodo para verificar validez de codigo de Servicio, recibe un número entero. Debe estar en un rango de [1 - 3]
     public static boolean servicioValido(int servicio){
         if (servicio > 0 &&  servicio < 4) {
             System.out.println("El servicio es valido.");
@@ -135,7 +135,7 @@ public class Validador {
             System.out.print(texto);
             String nombre = sc.nextLine();
 
-            // Si el nombre es valido, lo retorna como respuesta, de no ser asi, repite.
+            // Si el nombre es válido, lo retorna como respuesta, de no ser asi, repite.
             if (nombreValido(nombre)){
                 return nombre;
             }

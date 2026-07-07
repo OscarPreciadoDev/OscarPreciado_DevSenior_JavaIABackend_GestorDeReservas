@@ -1,6 +1,6 @@
 // El cerebro. Guarda y transforma las reservas
-// Aqui viven los arreglos paralelos
-// Agendar, listar, cancelar. Calcular el reporte del dia
+// Aquí viven los arreglos paralelos
+// Agendar, listar, cancelar. Calcular el reporte del día
 
 import java.util.Scanner;
 
@@ -8,7 +8,7 @@ public class Operaciones {
 
 
 
-    // Declaracion de variables constantes, como se definio desde la guia, las horas disponibles (serian 11 reservas) y los precios dados.
+    // Declaracion de variables constantes, como se definio desde la guía, las horas disponibles (serían 11 reservas) y los precios dados.
     static final int MAXRESERVAS = 11;
     static final int PRECIOCORTE = 25000;
     static final int PRECIOTINTE = 60000;
@@ -54,7 +54,7 @@ public class Operaciones {
 
         System.out.println("\n*** MENU DE INGRESO DE RESERVAS ***\n");
 
-        // Verifica que aun no esten llenas las reservas
+        // Verifica que aún no esten llenas las reservas
         if (total < MAXRESERVAS){
 
             // Asigna sobre el index de la variable de contador los nuevos datos ingresados, pasados por los validadores.
@@ -67,7 +67,7 @@ public class Operaciones {
             System.out.println("Reserva agendada correctamente.");
 
         }
-        // De estar llenas las reservas, indicar al usuario y no realizar nada mas
+        // De estar llenas las reservas, indicar al usuario y no realizar nada más
         else {
             System.out.println("Sin cupo para reservas disponible. ");
             System.out.println("No pudo agendarse la reserva.");
@@ -81,7 +81,7 @@ public class Operaciones {
     // Metodo para listar las reservas
     public static void listarReservas(){
 
-        // Verificar si aun no hay reservas agendadas
+        // Verificar si aún no hay reservas agendadas
         if (total == 0) {
             System.out.println("\nSin reservas registradas para hoy.");
 
@@ -110,7 +110,7 @@ public class Operaciones {
     // Metodo para cancelar una reserva, recibe al Scanner unicamente
     public static void cancelarReservas(Scanner sc){
 
-        // Verificar si aun no hay reservas agendadas
+        // Verificar si aún no hay reservas agendadas
         if (total == 0 ){
             System.out.println("\nSin reservas registradas para hoy.");
 
@@ -129,18 +129,18 @@ public class Operaciones {
                 // Se ajusta el index al real de array
                 int indexEliminar = indexIngresado - 1;
 
-                // Si el index esta dentro del rango de elementos existentes dentro del array
+                // Si el index está dentro del rango de elementos existentes dentro del array
                 if (indexEliminar >=0 && indexEliminar < total){
 
-                    // desde la ubicacion de dicho elemento, remplazar moviendo uno a la izquierda cada elemento hasta el ultimo elemento del array
-                    for (int i = indexEliminar; i < total -1 ; i++){ // Importante que sea el total -1 porque sino se saldria del index del array.
+                    // desde la ubicacion de dicho elemento, remplazar moviendo uno a la izquierda cada elemento hasta el último elemento del array
+                    for (int i = indexEliminar; i < total -1 ; i++){ // Importante que sea el total -1 porque si no se saldria del index del array.
 
                         // Se asigna la casilla con el valor del siguiente
                         nombres[i] = nombres[i+1];
                         horas[i] = horas[i+1];
                         codServicios[i] = codServicios[i+1];
                     }
-                    // Importante, actualizar el contador con -1, ya que se elimino una reserva
+                    // Importante, actualizar el contador con -1, ya que se eliminó una reserva
                     total--;
                     // Mensaje de confirmacion de reserva eliminada al usuario
                     System.out.println("Reserva eliminada correctamente.");
@@ -158,7 +158,7 @@ public class Operaciones {
     // Metodo que genera una tabla de reporte de ventas con las reservas agendadas
     public static void reporteFinanciero(){
 
-        // Verificar si hay reservas agendadas para el dia
+        // Verificar si hay reservas agendadas para el día
         if  (total == 0) {
             System.out.println("\nSin reservas registradas para hoy.");
             // De no tener reservas indicar que las ventas son nulas
@@ -167,7 +167,7 @@ public class Operaciones {
         // Si hay reservas se ejecuta el siguiente bloque
         else {
             // Variables de acumulador para los procedimientos agendados
-            int ventasTotales = 0;
+            int ventasTotales;
             int manicures = 0;
             int tintes = 0;
             int cortes = 0;
@@ -188,7 +188,7 @@ public class Operaciones {
                 }
             }
 
-            // Se hace el calculo de la venta final, multiplicando (procedimiento*precio) y sumandolos
+            // Se hace el cálculo de la venta final, multiplicando (procedimiento*precio) y sumandolos
             ventasTotales = ((manicures*PRECIOMANICURE) + (tintes*PRECIOTINTE) + (cortes*PRECIOCORTE));
 
 
@@ -205,7 +205,7 @@ public class Operaciones {
     }
 
     public static String llamarProcedimiento(int[] codServicios, int index){
-        String procedimiento = "";
+        String procedimiento ;
         switch (codServicios[index]){
             case 1:
                 procedimiento = "Corte de cabello";

@@ -2,7 +2,7 @@
 // Contiene un metodo que dibuja el menu y un metodo que lee la opcion del usuario
 
 import java.util.Scanner;           // Importacion de libreria de Scanner
-public class Menu {                 // Declaracion de la clase menu, publica para usarse libremente en el taller
+public class Menu {                 // Declaracion de la clase menu, pública para usarse libremente en el taller
 
     // Metodo que despliega un menu de opciones
     public static void desplegarMenu(){

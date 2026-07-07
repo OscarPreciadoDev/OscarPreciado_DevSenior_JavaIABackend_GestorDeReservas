@@ -1,8 +1,8 @@
 ## Resumen:
 
-En este primer proyecto se creara una aplicacion de consola para gestionar las reservas de un espacio real. Se utilizaran fundamentos como variables, tipos de datos, operadores, condicionales, ciclos, metodos con parametros y retorno, arreglos, Scanner, validacion de entradas y organizacion de codigo.
+En este primer proyecto se creará una aplicacion de consola para gestionar las reservas de un espacio real. Se utilizarán fundamentos como variables, tipos de datos, operadores, condicionales, ciclos, metodos con parametros y retorno, arreglos, Scanner, validacion de entradas y organizacion de codigo.
 
-Completada la primera entrega, esta app debe ejecutarse desde App.Java que es el archivo principal donde se encuentra el metodo main que permite la ejecucion, como se solicito esta app unicamente dispone de este punto de ejecucion. De alli en adelante el mismo programa indica al usuario las instrucciones desde su menu principal, y entrada por entrada... Esta diseñado para evitar errores comunes como nombres vacios, entrada de numeros verificada, entre otros errores comunes que pueden presentar los usuarios.
+Completada la primera entrega, esta app debe ejecutarse desde App.Java que es el archivo principal donde se encuentra el metodo main que permite la ejecucion, como se solicitó esta app unicamente dispone de este punto de ejecucion. De alli en adelante el mismo programa indica al usuario las instrucciones desde su menu principal, y entrada por entrada... Está diseñado para evitar errores comunes como nombres vacios, entrada de numeros verificada, entre otros errores comunes que pueden presentar los usuarios.
 
 Quedo atento a comentarios de correccion o mejoras. Muchas gracias
 
@@ -24,7 +24,7 @@ Quedo atento a comentarios de correccion o mejoras. Muchas gracias
 
 ## Boceto del proyecto:
 
-Una aplicacion CLI que corre en la terminal y muestra un menu. Doña Marta escribe un numero y la app responde. Debe permitir las siguientes opciones:
+Una aplicacion CLI que corre en la terminal y muestra un menu. Doña Marta escribe un número y la app responde. Debe permitir las siguientes opciones:
 
     - Agender cita (Nombre, Hora, Servicio)
     - Listar reservas del dia
@@ -34,7 +34,7 @@ Una aplicacion CLI que corre en la terminal y muestra un menu. Doña Marta escri
 
 ## Datos y reglas del negocio
 
-Para simplificar, los servicios se manejaran con los siguientes codigos fijos
+Para simplificar, los servicios se manejarán con los siguientes codigos fijos
 
     Codigo          | Servicio          | Precio
     1               | Corte de cabello  | $ 25.000
