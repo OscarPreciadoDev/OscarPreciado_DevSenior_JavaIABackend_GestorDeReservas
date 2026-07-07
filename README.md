@@ -2,6 +2,10 @@
 
 En este primer proyecto se creara una aplicacion de consola para gestionar las reservas de un espacio real. Se utilizaran fundamentos como variables, tipos de datos, operadores, condicionales, ciclos, metodos con parametros y retorno, arreglos, Scanner, validacion de entradas y organizacion de codigo.
 
+Completada la primera entrega, esta app debe ejecutarse desde App.Java que es el archivo principal donde se encuentra el metodo main que permite la ejecucion, como se solicito esta app unicamente dispone de este punto de ejecucion. De alli en adelante el mismo programa indica al usuario las instrucciones desde su menu principal, y entrada por entrada... Esta diseñado para evitar errores comunes como nombres vacios, entrada de numeros verificada, entre otros errores comunes que pueden presentar los usuarios.
+
+Quedo atento a comentarios de correccion o mejoras. Muchas gracias
+
 ## Especificaciones
 
 ## 1. Problema de negocio:
@@ -43,4 +47,7 @@ Para simplificar, los servicios se manejaran con los siguientes codigos fijos
     - El nombre de cliente no puede estar vacio.
     - El servicio debe ser (codigo) 1, 2 o 3. Cualquier otro numero se rechaza
     - La agenda tiene un cupo maximo (una constante, Ej: 11)
-    - 
+    
+## COMENTARIOS FINALES
+
+    Terminado este primer taller, estoy bastante satisfecho con la aplicacion de todos los temas trabajados en este primer modulo, las herramientas brindadas fueron de gran utilidad (guia) y permitieron enfrentar los retos de crear una app con un funcionamiento completo y asimismo evitando errores como que se rompiera, entradas erroneas, fuera de rango. etc etc... Quedo pendiente de anotaciones, mejoras, correcciones y cualquier consejo que permita mejorar esta primera app. 
